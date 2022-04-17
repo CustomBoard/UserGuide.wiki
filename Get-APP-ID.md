@@ -1,4 +1,4 @@
-### 1. 找到需要添加的APP（自定义输入法）
+### 1. 找到指定的APP，这里举例【自定义输入法】
 
 ![21881650173315_ pic](https://user-images.githubusercontent.com/103869893/163701903-5dcc59af-7398-46f5-a4d7-1e621f8cacce.jpg)
 
@@ -6,7 +6,7 @@
 
 ![21891650173315_ pic](https://user-images.githubusercontent.com/103869893/163701923-f18820be-6651-4619-92bd-6d05d3024894.jpg)
 
-### 3. 选择分享APP，此时会弹出分享面板，如图所示
+### 3. 选择分享App，此时会弹出分享面板，如图所示
 
 ![21901650173316_ pic](https://user-images.githubusercontent.com/103869893/163702098-cc3911c5-e1f9-4ddd-a7cb-a7809f1d6de7.jpg)
 
